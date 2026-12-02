@@ -1,5 +1,21 @@
 # Changelog
 
+## 7.6.1
+
+[Compare changes](https://github.com/sanity-io/cli/compare/cli-build-v7.6.0...cli-build-v7.6.1)
+
+_2026-12-02_
+
+### Bug Fixes
+
+- **deps:** update dependency @rolldown/plugin-babel to ^0.3.2 ([#2350](https://github.com/sanity-io/cli/pull/2350)) ([98fbc4b](https://github.com/sanity-io/cli/commit/98fbc4b8c0dd8d0ee595108608071e87454716b3))
+
+### Dependencies
+
+- The following workspace dependencies were updated
+  - dependencies
+    - @sanity/workbench-cli bumped to 2.22.1
+
 ## 7.6.0
 
 [Compare changes](https://github.com/sanity-io/cli/compare/cli-build-v7.5.1...cli-build-v7.6.0)
